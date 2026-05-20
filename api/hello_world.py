@@ -1,4 +1,3 @@
-# api/v1/demo.py
 from fastapi import APIRouter
 from base.response import ok
 from base.exceptions import BizError, ErrorCode
@@ -7,7 +6,7 @@ from base.exceptions import BizError, ErrorCode
 router = APIRouter()
 
 @router.get("/helloWorld")
-def read_root():
+def hello_world():
     return ok({"message": "Hello World"})
 
 
